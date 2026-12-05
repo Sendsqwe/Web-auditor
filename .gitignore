@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local drafts and generated audit reports (never leak real target reports!)
+rz.txt
+*.md
+!README.md
